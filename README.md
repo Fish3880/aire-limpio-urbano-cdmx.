@@ -38,7 +38,7 @@ clustering K-Means.
 
 ## Enlaces
 
-- Documento técnico: ..
+- Documento técnico: https://github.com/Fish3880/aire-limpio-urbano-cdmx./blob/main/AireLimpio%20Urbano.docx
 - Dashboard interactivo: file:///C:/Users/ssjon/Downloads/dashboard_airelimpio.html 
 - Video de presentación: _[agregar enlace cuando esté listo]_
 
