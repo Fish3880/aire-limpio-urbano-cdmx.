@@ -38,8 +38,8 @@ clustering K-Means.
 
 ## Enlaces
 
-- Documento técnico: _[agregar enlace]_
-- Dashboard interactivo: _[agregar enlace o abrir `dashboard_airelimpio.html` localmente]_
+- Documento técnico: ..
+- Dashboard interactivo: file:///C:/Users/ssjon/Downloads/dashboard_airelimpio.html 
 - Video de presentación: _[agregar enlace cuando esté listo]_
 
 ## Integridad de datos
